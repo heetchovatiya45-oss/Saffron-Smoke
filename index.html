@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Saffron & Smoke — a modern restaurant website with menu, gallery, reviews, and reservations."
+    />
+    <title>Saffron &amp; Smoke | Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a class="brand" href="#top" aria-label="Saffron and Smoke, home">
+          <span class="brand__mark" aria-hidden="true">S</span>
+          <span class="brand__text">
+            <span class="brand__name">Saffron &amp; Smoke</span>
+            <span class="brand__tag">Fine Dine • Grill • Desserts</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+            <span class="nav__toggleLines" aria-hidden="true"></span>
+            <span class="sr-only">Toggle navigation</span>
+          </button>
+
+          <div class="nav__menu" id="navMenu">
+            <a class="nav__link" href="#about">About</a>
+            <a class="nav__link" href="#menu">Menu</a>
+            <a class="nav__link" href="#order">Order Online</a>
+            <a class="nav__link" href="#gallery">Gallery</a>
+            <a class="nav__link" href="#reviews">Reviews</a>
+            <a class="nav__link" href="#reserve">Reservation</a>
+            <a class="nav__link" href="#contact">Contact</a>
+            <a class="btn btn--small btn--primary nav__cta" href="#reserve">Book a Table</a>
+            <button class="btn btn--small btn--ghost nav__cart" type="button" id="cartOpenBtn">
+              Cart <span class="badge" id="cartCount" aria-label="Cart item count">0</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="pill">
+              <span class="dot" aria-hidden="true"></span>
+              Open Today: <strong>12:00 PM – 11:30 PM</strong>
+            </p>
+            <h1 class="hero__title">
+              A modern dining experience with
+              <span class="accent">warm flavors</span> and a
+              <span class="accent">cozy ambience</span>.
+            </h1>
+            <p class="hero__subtitle">
+              Fresh ingredients, signature grills, handcrafted desserts — and service that feels like home.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#menu">Explore Menu</a>
+              <a class="btn btn--ghost" href="#reserve">Reserve Now</a>
+            </div>
+
+            <div class="hero__meta">
+              <div class="metaCard">
+                <div class="metaCard__title">Location</div>
+                <div class="metaCard__value">Main Boulevard, City</div>
+              </div>
+              <div class="metaCard">
+                <div class="metaCard__title">Delivery</div>
+                <div class="metaCard__value">30–45 mins</div>
+              </div>
+              <div class="metaCard">
+                <div class="metaCard__title">Rating</div>
+                <div class="metaCard__value">
+                  4.8/5 <span class="muted">(2.1k+)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <div class="heroCard">
+              <div class="heroCard__shine"></div>
+              <div class="heroCard__top">
+                <div class="heroCard__badge">Chef’s Pick</div>
+                <div class="heroCard__price">₹ 749</div>
+              </div>
+              <div class="heroCard__name">Smoked Chicken Steak</div>
+              <div class="heroCard__desc">Char-grilled • Pepper sauce • Seasonal sides</div>
+              <div class="heroCard__chips">
+                <span class="chip">Best Seller</span>
+                <span class="chip">Spicy</span>
+                <span class="chip">Gluten-Friendly</span>
+              </div>
+            </div>
+            <div class="hero__bg"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container section__grid">
+          <div>
+            <h2 class="section__title">About the Restaurant</h2>
+            <p class="section__lead">
+              At <strong>Saffron &amp; Smoke</strong>, we celebrate bold spices, slow-cooked comfort, and
+              contemporary plating — perfect for family dinners, date nights, and small celebrations.
+            </p>
+            <div class="featureGrid">
+              <div class="feature">
+                <div class="feature__icon" aria-hidden="true">🔥</div>
+                <div class="feature__body">
+                  <div class="feature__title">Signature Grills</div>
+                  <div class="feature__text">Smoked, charred, and finished with house sauces.</div>
+                </div>
+              </div>
+              <div class="feature">
+                <div class="feature__icon" aria-hidden="true">🥗</div>
+                <div class="feature__body">
+                  <div class="feature__title">Fresh &amp; Local</div>
+                  <div class="feature__text">Daily sourcing for crisp taste and better nutrition.</div>
+                </div>
+              </div>
+              <div class="feature">
+                <div class="feature__icon" aria-hidden="true">🍰</div>
+                <div class="feature__body">
+                  <div class="feature__title">Desserts Crafted In‑House</div>
+                  <div class="feature__text">Classic favorites with a modern twist.</div>
+                </div>
+              </div>
+              <div class="feature">
+                <div class="feature__icon" aria-hidden="true">🕯️</div>
+                <div class="feature__body">
+                  <div class="feature__title">Cozy Ambience</div>
+                  <div class="feature__text">Warm lighting, soft music, and calm seating.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="infoCard">
+            <h3 class="infoCard__title">Restaurant Details</h3>
+            <dl class="dl">
+              <div class="dl__row">
+                <dt>Phone</dt>
+                <dd><a href="tel:+911234567890">+91 12345 67890</a></dd>
+              </div>
+              <div class="dl__row">
+                <dt>Email</dt>
+                <dd><a href="mailto:hello@saffronsmoke.com">hello@saffronsmoke.com</a></dd>
+              </div>
+              <div class="dl__row">
+                <dt>Address</dt>
+                <dd>12/4, Main Boulevard, City, India</dd>
+              </div>
+              <div class="dl__row">
+                <dt>Hours</dt>
+                <dd>
+                  Mon–Fri: 12:00–23:30<br />
+                  Sat–Sun: 11:00–00:00
+                </dd>
+              </div>
+              <div class="dl__row">
+                <dt>Facilities</dt>
+                <dd>Family Seating • Wi‑Fi • Parking • Party Booking</dd>
+              </div>
+            </dl>
+
+            <div class="infoCard__actions">
+              <a class="btn btn--primary btn--small" href="#reserve">Reserve</a>
+              <a class="btn btn--ghost btn--small" href="#contact">Get Directions</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="menu">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title">Menu Highlights</h2>
+              <p class="section__lead">A carefully curated selection — easy to customize for your restaurant.</p>
+            </div>
+            <div class="filters" role="tablist" aria-label="Menu categories">
+              <button class="filter is-active" type="button" data-filter="all" role="tab" aria-selected="true">
+                All
+              </button>
+              <button class="filter" type="button" data-filter="starters" role="tab" aria-selected="false">
+                Starters
+              </button>
+              <button class="filter" type="button" data-filter="mains" role="tab" aria-selected="false">
+                Main Course
+              </button>
+              <button class="filter" type="button" data-filter="desserts" role="tab" aria-selected="false">
+                Desserts
+              </button>
+              <button class="filter" type="button" data-filter="drinks" role="tab" aria-selected="false">
+                Drinks
+              </button>
+            </div>
+          </div>
+
+          <div class="menuGrid" id="menuGrid" aria-live="polite">
+            <article class="menuItem" data-category="starters">
+              <div class="menuItem__top">
+                <h3 class="menuItem__name">Crispy Corn Chaat</h3>
+                <div class="menuItem__price">₹ 249</div>
+              </div>
+              <p class="menuItem__desc">Crispy sweet corn, tangy chutneys, fresh herbs.</p>
+              <div class="menuItem__tags">
+                <span class="tag tag--veg">Veg</span>
+                <span class="tag">Popular</span>
+              </div>
+            </article>
+
+            <article class="menuItem" data-category="starters">
+              <div class="menuItem__top">
+                <h3 class="menuItem__name">Tandoori Paneer Tikka</h3>
+                <div class="menuItem__price">₹ 329</div>
+              </div>
+              <p class="menuItem__desc">Charred cottage cheese, onions, peppers, mint dip.</p>
+              <div class="menuItem__tags">
+                <span class="tag tag--veg">Veg</span>
+                <span class="tag">Spicy</span>
+              </div>
+            </article>
+
+            <article class="menuItem" data-category="mains">
+              <div class="menuItem__top">
+                <h3 class="menuItem__name">Butter Chicken</h3>
+                <div class="menuItem__price">₹ 499</div>
+              </div>
+              <p class="menuItem__desc">Creamy tomato gravy, aromatic spices, charcoal finish.</p>
+              <div class="menuItem__tags">
+                <span class="tag tag--nonveg">Non‑Veg</span>
+                <span class="tag">Best Seller</span>
+              </div>
+            </article>
+
+            <article class="menuItem" data-category="mains">
+              <div class="menuItem__top">
+                <h3 class="menuItem__name">Smoked Dal Makhani</h3>
+                <div class="menuItem__price">₹ 369</div>
+              </div>
+              <p class="menuItem__desc">Slow-cooked black lentils, butter, cream, smoke aroma.</p>
+              <div class="menuItem__tags">
+                <span class="tag tag--veg">Veg</span>
+                <span class="tag">Chef’s Pick</span>
+              </div>
+            </article>
+
+            <article class="menuItem" data-category="desserts">
+              <div class="menuItem__top">
+                <h3 class="menuItem__name">Saffron Rasmalai</h3>
+                <div class="menuItem__price">₹ 199</div>
+              </div>
+              <p class="menuItem__desc">Soft cottage cheese discs in saffron milk.</p>
+              <div class="menuItem__tags">
+                <span class="tag tag--veg">Veg</span>
+                <span class="tag">Gluten‑Free</span>
+              </div>
+            </article>
+
+            <article class="menuItem" data-category="desserts">
+              <div class="menuItem__top">
+                <h3 class="menuItem__name">Chocolate Lava Cake</h3>
+                <div class="menuItem__price">₹ 259</div>
+              </div>
+              <p class="menuItem__desc">Molten center, vanilla ice cream, cocoa dust.</p>
+              <div class="menuItem__tags">
+                <span class="tag tag--veg">Veg</span>
+                <span class="tag">New</span>
+              </div>
+            </article>
+
+            <article class="menuItem" data-category="drinks">
+              <div class="menuItem__top">
+                <h3 class="menuItem__name">Mint Lemonade</h3>
+                <div class="menuItem__price">₹ 149</div>
+              </div>
+              <p class="menuItem__desc">Fresh mint, lime, chilled soda, light sweetness.</p>
+              <div class="menuItem__tags">
+                <span class="tag">Refreshing</span>
+              </div>
+            </article>
+
+            <article class="menuItem" data-category="drinks">
+              <div class="menuItem__top">
+                <h3 class="menuItem__name">Cold Coffee</h3>
+                <div class="menuItem__price">₹ 179</div>
+              </div>
+              <p class="menuItem__desc">Creamy blend, café-style, optional chocolate drizzle.</p>
+              <div class="menuItem__tags">
+                <span class="tag">Classic</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="section__foot">
+            <div class="callout">
+              <div class="callout__text">
+                <strong>Party / Catering?</strong> We do birthdays, office dinners, and small functions.
+              </div>
+              <div class="callout__actions">
+                <a class="btn btn--primary btn--small" href="#contact">Contact for Packages</a>
+                <a class="btn btn--ghost btn--small" href="#order">Order Online</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="order">
+        <div class="container section__grid section__grid--order">
+          <div>
+            <h2 class="section__title">Order Online</h2>
+            <p class="section__lead">
+              Add items from the menu to your cart and place an order for <strong>Pickup</strong> or <strong>Delivery</strong>.
+              (Payment can be added later.)
+            </p>
+
+            <div class="noteCard">
+              <div class="noteCard__title">How it works</div>
+              <ul class="noteCard__list">
+                <li>Browse menu → click <strong>Add</strong>.</li>
+                <li>Open cart → choose Pickup/Delivery → submit.</li>
+                <li>We’ll confirm your order by call/WhatsApp.</li>
+              </ul>
+            </div>
+
+            <div class="hero__actions" style="margin-top: 14px">
+              <button class="btn btn--primary" type="button" id="cartOpenBtn2">Open Cart</button>
+              <a class="btn btn--ghost" href="#menu">Add Items</a>
+            </div>
+
+            <div class="spacer"></div>
+            <form class="form" id="trackOrderForm" novalidate>
+              <h3 class="form__title">Track Your Order</h3>
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Order ID</span>
+                  <input class="field__input" name="orderId" type="number" inputmode="numeric" min="1" placeholder="e.g. 12" required />
+                  <span class="field__error" aria-live="polite"></span>
+                </label>
+                <label class="field">
+                  <span class="field__label">Phone</span>
+                  <input class="field__input" name="phone" type="tel" autocomplete="tel" placeholder="Same phone used in order" required />
+                  <span class="field__error" aria-live="polite"></span>
+                </label>
+              </div>
+              <div class="form__actions">
+                <button class="btn btn--primary" type="submit" id="trackBtn">Track</button>
+                <p class="form__hint">We show status only when the phone matches.</p>
+              </div>
+              <div class="toast" id="trackToast" role="status" aria-live="polite" aria-atomic="true"></div>
+            </form>
+
+            <div class="trackCard" id="trackResult" hidden>
+              <div class="trackCard__top">
+                <div>
+                  <div class="trackCard__title">Order <span id="trackOrderId">#</span></div>
+                  <div class="trackCard__meta" id="trackMeta">—</div>
+                </div>
+                <div class="trackPill" id="trackPill">—</div>
+              </div>
+              <div class="trackSteps" aria-label="Order progress">
+                <div class="step" data-step="placed">
+                  <div class="step__dot"></div>
+                  <div class="step__label">Placed</div>
+                </div>
+                <div class="step" data-step="confirmed">
+                  <div class="step__dot"></div>
+                  <div class="step__label">Confirmed</div>
+                </div>
+                <div class="step" data-step="preparing">
+                  <div class="step__dot"></div>
+                  <div class="step__label">Preparing</div>
+                </div>
+                <div class="step" data-step="completed">
+                  <div class="step__dot"></div>
+                  <div class="step__label">Ready / Completed</div>
+                </div>
+              </div>
+              <div class="trackCard__hint" id="trackHint">—</div>
+            </div>
+          </div>
+
+          <aside class="infoCard">
+            <h3 class="infoCard__title">Delivery Details</h3>
+            <dl class="dl">
+              <div class="dl__row">
+                <dt>Min Order</dt>
+                <dd>₹ 199</dd>
+              </div>
+              <div class="dl__row">
+                <dt>Delivery</dt>
+                <dd>30–45 mins</dd>
+              </div>
+              <div class="dl__row">
+                <dt>Pickup</dt>
+                <dd>Ready in 15–25 mins</dd>
+              </div>
+              <div class="dl__row">
+                <dt>Support</dt>
+                <dd><a href="tel:+911234567890">+91 12345 67890</a></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="gallery">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title">Gallery</h2>
+              <p class="section__lead">Use your real food photos here — these are stylish placeholders.</p>
+            </div>
+          </div>
+
+          <div class="galleryGrid">
+            <figure class="shot shot--1">
+              <figcaption class="shot__cap">Signature Grill Platter</figcaption>
+            </figure>
+            <figure class="shot shot--2">
+              <figcaption class="shot__cap">Warm Ambience</figcaption>
+            </figure>
+            <figure class="shot shot--3">
+              <figcaption class="shot__cap">Dessert Studio</figcaption>
+            </figure>
+            <figure class="shot shot--4">
+              <figcaption class="shot__cap">Fresh Mocktails</figcaption>
+            </figure>
+            <figure class="shot shot--5">
+              <figcaption class="shot__cap">Family Seating</figcaption>
+            </figure>
+            <figure class="shot shot--6">
+              <figcaption class="shot__cap">Chef’s Specials</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="reviews">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title">What Guests Say</h2>
+              <p class="section__lead">Real words build trust — replace these with your actual reviews.</p>
+            </div>
+          </div>
+
+          <div class="reviewGrid">
+            <article class="review">
+              <div class="review__top">
+                <div class="avatar" aria-hidden="true">A</div>
+                <div>
+                  <div class="review__name">Ayesha</div>
+                  <div class="review__meta">Google • 5.0</div>
+                </div>
+              </div>
+              <p class="review__text">
+                “Amazing ambience and super polite staff. The grilled chicken was perfectly smoky and juicy.”
+              </p>
+            </article>
+
+            <article class="review">
+              <div class="review__top">
+                <div class="avatar" aria-hidden="true">R</div>
+                <div>
+                  <div class="review__name">Rohit</div>
+                  <div class="review__meta">Zomato • 4.8</div>
+                </div>
+              </div>
+              <p class="review__text">
+                “Best butter chicken in town. Loved the fast service and the dessert menu.”
+              </p>
+            </article>
+
+            <article class="review">
+              <div class="review__top">
+                <div class="avatar" aria-hidden="true">S</div>
+                <div>
+                  <div class="review__name">Simran</div>
+                  <div class="review__meta">Instagram • 4.9</div>
+                </div>
+              </div>
+              <p class="review__text">
+                “Perfect place for date night. The lighting, music, and mocktails were all on point.”
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reserve">
+        <div class="container section__grid section__grid--reserve">
+          <div>
+            <h2 class="section__title">Reserve a Table</h2>
+            <p class="section__lead">
+              Book in seconds. We’ll confirm by call/WhatsApp. For large groups (8+), please contact us directly.
+            </p>
+
+            <div class="noteCard">
+              <div class="noteCard__title">Quick Info</div>
+              <ul class="noteCard__list">
+                <li>Same‑day booking available (subject to tables).</li>
+                <li>Last reservation slot: 10:45 PM.</li>
+                <li>Special requests are welcome (birthday, anniversary).</li>
+              </ul>
+            </div>
+          </div>
+
+          <form class="form" id="reservationForm" novalidate>
+            <div class="form__row">
+              <label class="field">
+                <span class="field__label">Full Name</span>
+                <input class="field__input" name="name" type="text" autocomplete="name" required />
+                <span class="field__error" aria-live="polite"></span>
+              </label>
+              <label class="field">
+                <span class="field__label">Phone</span>
+                <input
+                  class="field__input"
+                  name="phone"
+                  type="tel"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  placeholder="+91 98765 43210"
+                  required
+                />
+                <span class="field__error" aria-live="polite"></span>
+              </label>
+            </div>
+
+            <div class="form__row">
+              <label class="field">
+                <span class="field__label">Date</span>
+                <input class="field__input" name="date" type="date" required />
+                <span class="field__error" aria-live="polite"></span>
+              </label>
+              <label class="field">
+                <span class="field__label">Time</span>
+                <input class="field__input" name="time" type="time" required />
+                <span class="field__error" aria-live="polite"></span>
+              </label>
+            </div>
+
+            <div class="form__row">
+              <label class="field">
+                <span class="field__label">Guests</span>
+                <select class="field__input" name="guests" required>
+                  <option value="" selected disabled>Select</option>
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>4</option>
+                  <option>5</option>
+                  <option>6</option>
+                  <option>7</option>
+                  <option>8</option>
+                </select>
+                <span class="field__error" aria-live="polite"></span>
+              </label>
+              <label class="field">
+                <span class="field__label">Occasion (optional)</span>
+                <input class="field__input" name="occasion" type="text" placeholder="Birthday, Anniversary..." />
+                <span class="field__error" aria-live="polite"></span>
+              </label>
+            </div>
+
+            <label class="field">
+              <span class="field__label">Special Request (optional)</span>
+              <textarea class="field__input field__textarea" name="message" rows="4" placeholder="Any notes..."></textarea>
+              <span class="field__error" aria-live="polite"></span>
+            </label>
+
+            <div class="form__actions">
+              <button class="btn btn--primary" type="submit">Confirm Reservation</button>
+              <p class="form__hint">
+                By submitting, you agree to be contacted for confirmation.
+              </p>
+            </div>
+
+            <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="contact">
+        <div class="container section__grid section__grid--contact">
+          <div>
+            <h2 class="section__title">Contact &amp; Directions</h2>
+            <p class="section__lead">
+              Call for quick bookings, party packages, or custom menu requests.
+            </p>
+
+            <div class="contactCards">
+              <a class="contactCard" href="tel:+911234567890">
+                <div class="contactCard__icon" aria-hidden="true">📞</div>
+                <div class="contactCard__body">
+                  <div class="contactCard__title">Phone</div>
+                  <div class="contactCard__value">+91 12345 67890</div>
+                </div>
+              </a>
+
+              <a class="contactCard" href="mailto:hello@saffronsmoke.com">
+                <div class="contactCard__icon" aria-hidden="true">✉️</div>
+                <div class="contactCard__body">
+                  <div class="contactCard__title">Email</div>
+                  <div class="contactCard__value">hello@saffronsmoke.com</div>
+                </div>
+              </a>
+
+              <a class="contactCard" href="#top">
+                <div class="contactCard__icon" aria-hidden="true">📍</div>
+                <div class="contactCard__body">
+                  <div class="contactCard__title">Address</div>
+                  <div class="contactCard__value">12/4, Main Boulevard, City</div>
+                </div>
+              </a>
+            </div>
+
+            <div class="hoursCard" aria-label="Opening hours">
+              <div class="hoursCard__title">Opening Hours</div>
+              <div class="hoursCard__grid">
+                <div class="hoursRow">
+                  <span class="hoursRow__day">Mon – Fri</span>
+                  <span class="hoursRow__time">12:00 PM – 11:30 PM</span>
+                </div>
+                <div class="hoursRow">
+                  <span class="hoursRow__day">Sat – Sun</span>
+                  <span class="hoursRow__time">11:00 AM – 12:00 AM</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="spacer"></div>
+            <form class="form" id="contactForm" novalidate>
+              <h3 class="form__title">Send a Message</h3>
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Your Name</span>
+                  <input class="field__input" name="name" type="text" autocomplete="name" required />
+                  <span class="field__error" aria-live="polite"></span>
+                </label>
+                <label class="field">
+                  <span class="field__label">Phone or Email</span>
+                  <input
+                    class="field__input"
+                    name="phoneOrEmail"
+                    type="text"
+                    autocomplete="email"
+                    placeholder="98765 43210 or you@email.com"
+                    required
+                  />
+                  <span class="field__error" aria-live="polite"></span>
+                </label>
+              </div>
+              <label class="field">
+                <span class="field__label">Message</span>
+                <textarea class="field__input field__textarea" name="message" rows="4" required></textarea>
+                <span class="field__error" aria-live="polite"></span>
+              </label>
+              <div class="form__actions">
+                <button class="btn btn--primary" type="submit">Send</button>
+                <p class="form__hint">We usually reply within a few hours.</p>
+              </div>
+              <div class="toast" id="contactToast" role="status" aria-live="polite" aria-atomic="true"></div>
+            </form>
+          </div>
+
+          <div class="mapCard" aria-label="Map">
+            <div class="mapCard__frame">
+              <iframe
+                title="Map placeholder"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=India&output=embed"
+              ></iframe>
+            </div>
+            <p class="mapCard__hint">
+              Replace the map link with your exact restaurant location.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">Saffron &amp; Smoke</div>
+          <div class="footer__muted">
+            © <span id="year"></span> Saffron &amp; Smoke. All rights reserved.
+          </div>
+        </div>
+        <div class="footer__right">
+          <a class="footer__link" href="#about">About</a>
+          <a class="footer__link" href="#menu">Menu</a>
+          <a class="footer__link" href="#reserve">Reservation</a>
+          <a class="footer__link" href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="toTop" id="toTop" type="button" aria-label="Back to top">
+      <span aria-hidden="true">↑</span>
+    </button>
+
+    <div class="cartOverlay" id="cartOverlay" hidden></div>
+    <aside class="cart" id="cartDrawer" aria-label="Cart" aria-hidden="true">
+      <div class="cart__head">
+        <div>
+          <div class="cart__title">Your Cart</div>
+          <div class="cart__muted" id="cartSubtitle">0 items</div>
+        </div>
+        <button class="cart__close" type="button" id="cartCloseBtn" aria-label="Close cart">✕</button>
+      </div>
+
+      <div class="cart__body">
+        <div class="cart__empty" id="cartEmpty">
+          <div class="cart__emptyTitle">Cart is empty</div>
+          <div class="cart__emptyText">Go to menu and add your favorite items.</div>
+          <a class="btn btn--primary btn--small" href="#menu" id="cartGoMenuBtn">Go to Menu</a>
+        </div>
+
+        <div class="cart__items" id="cartItems"></div>
+
+        <div class="cart__summary" id="cartSummary">
+          <div class="sumRow">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">₹ 0</strong>
+          </div>
+          <div class="sumRow sumRow--muted">
+            <span>Delivery fee</span>
+            <span id="cartDeliveryFee">₹ 0</span>
+          </div>
+          <div class="sumRow sumRow--total">
+            <span>Total</span>
+            <strong id="cartTotal">₹ 0</strong>
+          </div>
+        </div>
+
+        <form class="form cart__form" id="orderForm" novalidate>
+          <h3 class="form__title">Checkout</h3>
+          <div class="segmented" role="group" aria-label="Order type">
+            <label class="segmented__item">
+              <input type="radio" name="orderType" value="pickup" checked />
+              <span>Pickup</span>
+            </label>
+            <label class="segmented__item">
+              <input type="radio" name="orderType" value="delivery" />
+              <span>Delivery</span>
+            </label>
+          </div>
+
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Name</span>
+              <input class="field__input" name="name" type="text" autocomplete="name" required />
+              <span class="field__error" aria-live="polite"></span>
+            </label>
+            <label class="field">
+              <span class="field__label">Phone</span>
+              <input class="field__input" name="phone" type="tel" autocomplete="tel" required />
+              <span class="field__error" aria-live="polite"></span>
+            </label>
+          </div>
+
+          <label class="field" id="addressField">
+            <span class="field__label">Delivery Address</span>
+            <textarea class="field__input field__textarea" name="address" rows="3" placeholder="House/Street/Area..." required></textarea>
+            <span class="field__error" aria-live="polite"></span>
+          </label>
+
+          <label class="field">
+            <span class="field__label">Notes (optional)</span>
+            <textarea class="field__input field__textarea" name="notes" rows="3" placeholder="No onion, extra spicy..."></textarea>
+            <span class="field__error" aria-live="polite"></span>
+          </label>
+
+          <div class="form__actions">
+            <button class="btn btn--primary" type="submit" id="placeOrderBtn">Place Order</button>
+            <p class="form__hint">You’ll receive a confirmation call/WhatsApp.</p>
+          </div>
+          <div class="toast" id="orderToast" role="status" aria-live="polite" aria-atomic="true"></div>
+        </form>
+      </div>
+    </aside>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
+
